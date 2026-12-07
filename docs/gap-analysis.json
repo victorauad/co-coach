@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-30",
+  "gerado_em": "2026-12-07",
   "total_kb": 110,
   "contagem_por_tema": {
     "setup": 6,
@@ -27,93 +27,93 @@
     {
       "tema": "outros",
       "total_arquivos": 1,
-      "dias_sem_atualizar": 163,
+      "dias_sem_atualizar": 170,
       "prioridade": "normal",
       "motivos": [
         "apenas 1 arquivo(s) indexado(s)",
-        "sem conteúdo novo há 163 dias"
+        "sem conteúdo novo há 170 dias"
       ]
     },
     {
       "tema": "agentes-ia",
       "total_arquivos": 1,
-      "dias_sem_atualizar": 149,
+      "dias_sem_atualizar": 156,
       "prioridade": "normal",
       "motivos": [
         "apenas 1 arquivo(s) indexado(s)",
-        "sem conteúdo novo há 149 dias"
+        "sem conteúdo novo há 156 dias"
       ]
     },
     {
       "tema": "workflow",
       "total_arquivos": 3,
-      "dias_sem_atualizar": 160,
+      "dias_sem_atualizar": 167,
       "prioridade": "normal",
       "motivos": [
-        "sem conteúdo novo há 160 dias"
+        "sem conteúdo novo há 167 dias"
       ]
     },
     {
       "tema": "setup",
       "total_arquivos": 6,
-      "dias_sem_atualizar": 158,
+      "dias_sem_atualizar": 165,
       "prioridade": "normal",
       "motivos": [
-        "sem conteúdo novo há 158 dias"
+        "sem conteúdo novo há 165 dias"
       ]
     },
     {
       "tema": "prompts",
       "total_arquivos": 6,
-      "dias_sem_atualizar": 158,
+      "dias_sem_atualizar": 165,
       "prioridade": "normal",
       "motivos": [
-        "sem conteúdo novo há 158 dias"
+        "sem conteúdo novo há 165 dias"
       ]
     },
     {
       "tema": "mcp",
       "total_arquivos": 8,
-      "dias_sem_atualizar": 161,
+      "dias_sem_atualizar": 168,
       "prioridade": "normal",
       "motivos": [
-        "sem conteúdo novo há 161 dias"
+        "sem conteúdo novo há 168 dias"
       ]
     },
     {
       "tema": "skills",
       "total_arquivos": 11,
-      "dias_sem_atualizar": 160,
+      "dias_sem_atualizar": 167,
       "prioridade": "normal",
       "motivos": [
-        "sem conteúdo novo há 160 dias"
+        "sem conteúdo novo há 167 dias"
       ]
     },
     {
       "tema": "metodologia",
       "total_arquivos": 13,
-      "dias_sem_atualizar": 141,
+      "dias_sem_atualizar": 148,
       "prioridade": "normal",
       "motivos": [
-        "sem conteúdo novo há 141 dias"
+        "sem conteúdo novo há 148 dias"
       ]
     },
     {
       "tema": "agentes",
       "total_arquivos": 16,
-      "dias_sem_atualizar": 141,
+      "dias_sem_atualizar": 148,
       "prioridade": "normal",
       "motivos": [
-        "sem conteúdo novo há 141 dias"
+        "sem conteúdo novo há 148 dias"
       ]
     },
     {
       "tema": "ferramentas",
       "total_arquivos": 45,
-      "dias_sem_atualizar": 141,
+      "dias_sem_atualizar": 148,
       "prioridade": "normal",
       "motivos": [
-        "sem conteúdo novo há 141 dias"
+        "sem conteúdo novo há 148 dias"
       ]
     }
   ]
